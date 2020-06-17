@@ -1,7 +1,7 @@
 Welcome to the kanban-app-container wiki!
 
 Login page
-![login page](https://ibb.co/48Xg841)
+![login page](ibb.co/48Xg841)
 
 Register page
 ![register page](https://ibb.co/P6t3jsj)
